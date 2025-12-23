@@ -502,7 +502,7 @@ export default function ResultScreen() {
                     {/* Analysis Info */}
                     <View style={styles.analysisContainer}>
                         <View style={styles.analysisItem}>
-                            <Text style={styles.analysisLabel}>Analiz ID: {analysisData.id}</Text>
+                            <Text style={styles.analysisLabel}>{t('analysisId')}: {analysisData.id}</Text>
                         </View>
                         <View style={styles.analysisDivider}>
                             <TouchableOpacity
@@ -529,7 +529,7 @@ export default function ResultScreen() {
                             </TouchableOpacity>
                         </View>
                         <View style={styles.analysisItem}>
-                            <Text style={styles.analysisLabel}>Güvenilirlik: {analysisData.confidence}</Text>
+                            <Text style={styles.analysisLabel}>{t('reliability')}: {analysisData.confidence}</Text>
                         </View>
                     </View>
 

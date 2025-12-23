@@ -245,6 +245,9 @@ const translations = {
         noSymbols: 'No symbols',
         dreamJourneyProgress: 'Dream Journey Progress',
         keyStats: 'Key Stats',
+        insightScore: 'Insight Score',
+        analysisId: 'Analysis ID',
+        reliability: 'Reliability',
 
         // Avatar
         changeAvatar: 'Change Avatar',
@@ -545,6 +548,9 @@ const translations = {
         noSymbols: 'Sembol yok',
         dreamJourneyProgress: 'Rüya Yolculuğu İlerlemesi',
         keyStats: 'Önemli İstatistikler',
+        insightScore: 'İçgörü Puanı',
+        analysisId: 'Analiz ID',
+        reliability: 'Güvenilirlik',
 
         // Avatar
         changeAvatar: 'Avatar Değiştir',

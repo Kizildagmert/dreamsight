@@ -190,7 +190,7 @@ export default function JournalScreen() {
                   activeOpacity={0.7}
                   style={styles.scoreHeader}
                 >
-                  <Text style={styles.scoreLabel}>Insight Score</Text>
+                  <Text style={styles.scoreLabel}>{t('insightScore')}</Text>
                   <Ionicons
                     name="information-circle-outline"
                     size={14}
@@ -415,6 +415,7 @@ const styles = StyleSheet.create({
   emptyListContent: {
     flexGrow: 1,
     paddingHorizontal: SPACING.xl,
+    justifyContent: 'center',
   },
 
   // Month Header
@@ -560,7 +561,8 @@ const styles = StyleSheet.create({
     borderRadius: RADIUS.md,
     padding: SPACING.sm,
     width: 200,
-    zIndex: 10,
+    zIndex: 999,
+    elevation: 10,
     ...SHADOWS.card,
   },
   tooltipText: {
@@ -598,7 +600,7 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    paddingVertical: SPACING.xxxl,
+    minHeight: 400,
   },
   emptyTitle: {
     fontSize: TYPOGRAPHY.sizes.h2,
